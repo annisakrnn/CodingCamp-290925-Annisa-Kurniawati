@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Todo List</h1>
+        
+        <!-- Form Input -->
+        <form id="todoForm">
+            <input type="text" id="todoInput" placeholder="Add a todo..." required>
+            <input type="date" id="dateInput" required>
+            <button type="submit">+</button>
+        </form>
+        
+        <!-- Pesan Error -->
+        <p id="errorMsg" class="error" style="display: none;">Tugas dan tanggal tidak boleh kosong!</p>
+        
+        <!-- Input Filter dan Delete All -->
+        <div class="controls">
+            <input type="text" id="filterInput" placeholder="Filter...">
+            <button id="deleteAllBtn">DELETE ALL</button>
+        </div>
+        
+        <!-- Daftar To-Do -->
+        <table id="todoList">
+            <thead>
+                <tr>
+                    <th>Task</th>
+                    <th>Due Date</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="todoBody"></tbody>
+        </table>
+        <p id="noTaskMsg" class="no-task">No task found</p>
+    </div>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
